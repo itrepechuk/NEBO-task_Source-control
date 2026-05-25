@@ -89,8 +89,3 @@ Start broad, then narrow.
 
 ---
 
-## Further Reading
-
-- [OpenAI Prompt Engineering Guide](https://platform.openai.com/docs/guides/prompt-engineering)
-- [Anthropic's Claude Prompting Guide](https://docs.claude.ai/en/docs/build-with-claude/prompt-engineering/overview)
-- See also: [01-getting-started.md](./01-getting-started.md)
