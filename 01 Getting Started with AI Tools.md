@@ -58,12 +58,12 @@ Different AI tools are suited to different tasks:
 > "Write something about AI."
 
 ✅ Strong prompt:
-> "Write a 3-paragraph introduction to AI tools for non-technical employees at a mid-sized company. Keep the tone friendly and avoid jargon."
+> "Write a 3-paragraph introduction to AI tools for non-technical employees at a mid-sized company. Keep the tone friendly and avoid jargon.The introduction should explain what AI tools are in simple terms, how they can support everyday work, and why employees do not need a technical background to use them effectively."
 
 ---
 
 ## Next Steps
 
-- Read [02-prompt-engineering.md](./02-prompt-engineering.md) to learn how to craft better prompts
+- Read [02-prompt-engineering.md](https://github.com/itrepechuk/NEBO-task_Source-control/blob/main/02%20Prompt%20Engineering.md#02--prompt-engineering) to learn how to craft better prompts
 - Explore [03-use-cases.md](./03-use-cases.md) for practical examples in your role
 - Review [05-safety-and-ethics.md](./05-safety-and-ethics.md) before using AI for work tasks
