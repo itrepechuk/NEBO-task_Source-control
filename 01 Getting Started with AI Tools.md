@@ -64,6 +64,6 @@ Different AI tools are suited to different tasks:
 
 ## Next Steps
 
-- Read [02-prompt-engineering.md](./02-prompt-engineering.md) to learn how to craft better prompts
+- Read [02-prompt-engineering.md]) to learn how to craft better prompts
 - Explore [03-use-cases.md](./03-use-cases.md) for practical examples in your role
 - Review [05-safety-and-ethics.md](./05-safety-and-ethics.md) before using AI for work tasks
