@@ -87,5 +87,3 @@ Start broad, then narrow.
 ### Brainstorming
 > "Generate 10 creative names for a productivity app aimed at remote teams. Make them memorable and domain-friendly."
 
----
-
