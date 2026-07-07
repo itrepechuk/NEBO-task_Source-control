@@ -2,7 +2,7 @@
 
 ## What Is AI?
 
-Artificial Intelligence (AI) refers to systems that can perform tasks typically requiring human intelligence — such as understanding language, generating text, analyzing data, writing code, or creating images.
+Artificial Intelligence (AI) includes systems that can carry out tasks typically needing human intelligence. These tasks might be things like understanding language, generating text, analyzing data, coding, or creating images. It’s a fascinating field with many exciting possibilities!
 
 Modern AI tools like Claude, ChatGPT, Gemini, and Copilot are powered by **Large Language Models (LLMs)** — systems trained on massive amounts of text to understand and generate human language.
 
