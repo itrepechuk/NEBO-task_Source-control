@@ -1,6 +1,6 @@
 # 03 — AI Use Cases by Role
 
-AI tools are versatile. This guide maps common job functions to practical, ready-to-use AI applications.
+AI tools are highly adaptable. This guide correlates typical job functions with practical, ready-to-implement AI applications.
 
 ---
 
