@@ -1,6 +1,6 @@
 # 04 — AI Tools Overview
 
-A reference guide to the most commonly used AI tools, their strengths, and when to use them.
+An overview of popular AI tools, what they do best, and when to use each.
 
 ---
 
